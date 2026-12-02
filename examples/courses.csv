@@ -1,0 +1,11 @@
+course_id,course_name,provider,start_date,end_date,price,currency
+001,Python Basics,University A,2026-09-01,2026-11-01,250,USD
+002,Data Analytics,University B,2026-10-01,2026-09-01,-100,USD
+001,Python Basics,University A,2026-09-01,2026-11-01,250,USD
+003,SQL Fundamentals,,invalid,2026-12-01,0,USD
+004, Project Planning ,University C,2026/09/01,2026-12-01,300,usd
+005,Statistics,University D,2026-09-01,2026-12-01,200,EUR
+006,Data Engineering,University E,2026-09-01,2026-12-01,350,USD
+007,Management,University F,2026-09-01,2026-12-01,99999,USD
+008,Algorithms,University G,2026-09-01,2026-12-01,free,USD
+009,Open Learning,University H,2026-09-01,2026-12-01,0,USD
